@@ -10,4 +10,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          curl -fsS "你的網址..." -H "apikey: sb_publishable_clwwXy0ncvjIQYwA0wmPcg_3kc-qMfk"
+          curl -fsS "https://anpnqmqsnumimwtaeule.supabase.co/rest/v1/rate_versions?select=id&limit=1" -H "apikey: sb_publishable_clwwXy0ncvjIQYwA0wmPcg_3kc-qMfk"
